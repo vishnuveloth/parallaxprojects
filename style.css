@@ -1,0 +1,69 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+.navbar{
+    display: flex;
+    align-items: center;      
+    justify-content: space-between; 
+    padding: 10px 20px;
+    background-color:#6EB16E
+}
+
+.logo {
+    height: 60px; 
+    width: auto;
+}
+
+header a {
+    margin-left: 50px;
+    text-decoration: none;
+    color: #d7e4da;
+    font-weight: 500;
+}
+
+header a:hover {
+    color: #007BFF;
+}
+.parallax{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: url(./images/serene-rainforest-scene-with-lush-green-foliage-and-gentle-rainfall-natural-background-for-relaxation-photo.jpg)no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+#Butterfly{
+    position: absolute;
+    font-size: 6rem;
+    color: #1da14d;
+    transition: opacity 0.3s ease;
+    text-shadow: 2px 4px 5px rgb(242, 240, 237);
+}
+.parallax img{
+    position: absolute;
+    top: 40%;
+    left: 20%;
+    pointer-events: none;
+    width: 40%;
+}
+.lorem{
+    background-color: rgb(110, 177, 110);
+    color: white;
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+}
+.lorem p{
+    padding-top: 4%;
+    margin-left: 10%;
+    width: 80%;
+}
